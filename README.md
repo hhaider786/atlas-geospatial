@@ -4,6 +4,8 @@
 
 **Accepted by the Punjab Information Technology Board (PITB) for national-level deployment.**
 
+> **Code availability:** Source code is under NDA with PITB. This repo documents the full system architecture, engineering decisions, and outcomes — giving readers a complete picture of what was built and why.
+
 ---
 
 ## Overview
@@ -122,7 +124,11 @@ This validated the dual-database approach for high-volume national geospatial wo
 
 ## Note on Code Availability
 
-Source code is not publicly available due to a non-disclosure agreement with the Punjab Information Technology Board (PITB). This repository documents the system architecture, methodology, and outcomes.
+**Source code is not publicly available.** A non-disclosure agreement (NDA) was signed with the Punjab Information Technology Board (PITB) as part of the national deployment acceptance. The full codebase resides on a machine in Pakistan and is subject to PITB's IP terms.
+
+This is intentional — not incomplete work. The architecture document above covers the system design, engineering decisions, and outcomes in sufficient detail to evaluate the depth and complexity of the project. The custom WFS-T service, dual-database architecture, and performance benchmarks represent the substantive technical contributions.
+
+If you are a recruiter or engineer reviewing this project and want to discuss the implementation further, please reach out directly.
 
 ---
 
